@@ -1,5 +1,6 @@
 export const SAVE_KEY = 'pocket-museum:save'
-export interface MuseumSave { schema_version: number; discovered_object_ids: string[]; collections: unknown[]; exhibitions: unknown[]; rooms: unknown[]; decorations: string[]; curator_notes: Record<string,string>; settings: { reducedMotion: boolean; textScale: number } }
+export interface Exhibition { id: string; name: string; description: string; theme: string; object_ids: string[]; display_layout: (string | null)[]; created_at: string; updated_at: string }
+export interface MuseumSave { schema_version: number; discovered_object_ids: string[]; collections: unknown[]; exhibitions: Exhibition[]; rooms: unknown[]; decorations: string[]; curator_notes: Record<string,string>; settings: { reducedMotion: boolean; textScale: number } }
 export const emptySave = (): MuseumSave => ({ schema_version: 1, discovered_object_ids: [], collections: [], exhibitions: [], rooms: [], decorations: [], curator_notes: {}, settings: { reducedMotion: false, textScale: 1 } })
 export interface StorageService { load(): { save: MuseumSave; available: boolean }; write(s: MuseumSave): boolean }
 export const localStorageService: StorageService = {

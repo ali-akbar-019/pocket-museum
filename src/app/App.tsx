@@ -3,6 +3,7 @@ import { ArtPlaceholder } from '../components/ArtPlaceholder'
 import { useSave } from './useSave'
 import { DiscoveryRoom } from '../features/discovery/DiscoveryRoom'
 import { CollectionsPage } from '../features/collections/CollectionsPage'
+import { ExhibitionStudio } from '../features/exhibitions/ExhibitionStudio'
 import { ObjectDetail } from '../features/objects/ObjectDetail'
 
 const pages = [['/', 'Entrance'], ['/museum', 'Museum floor'], ['/collections', 'Collections'], ['/studio', 'Exhibition studio'], ['/discover', 'Discovery room'], ['/settings', 'Settings']]
@@ -31,7 +32,7 @@ export default function App() {
       <Route path="/" element={<Entrance save={save} available={available} />} />
       <Route path="/museum" element={<Stub title="Museum floor" note="Rooms and cabinets arrive in phase 2." />} />
       <Route path="/collections" element={<CollectionsPage save={save} />} />
-      <Route path="/studio" element={<Stub title="Exhibition studio" note="Exhibition builder arrives in phase 4." />} />
+      <Route path="/studio" element={<ExhibitionStudio save={save} update={update} />} />
       <Route path="/discover" element={<DiscoveryRoom save={save} update={update} />
       } />
       <Route path="/object/:id" element={<ObjectDetail save={save} update={update} />} />
