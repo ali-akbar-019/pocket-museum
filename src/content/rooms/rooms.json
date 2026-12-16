@@ -1,0 +1,10 @@
+[
+{"id":"main","name":"Main hall","background_asset_id":"PM-001","unlock":null,
+ "cabinets":[{"id":"main-tall","name":"Tall glass cabinet","kind":"tall","slots":3},{"id":"main-table","name":"Tabletop case","kind":"tabletop","slots":2},{"id":"main-shelf","name":"Open shelf","kind":"shelf","slots":3}]},
+{"id":"botanical","name":"Botanical room","background_asset_id":"PM-003","unlock":{"category":"nature","count":3},
+ "cabinets":[{"id":"bot-tall","name":"Specimen cabinet","kind":"tall","slots":3},{"id":"bot-table","name":"Worktable case","kind":"tabletop","slots":2}]},
+{"id":"geology","name":"Earth and stone room","background_asset_id":"PM-004","unlock":{"category":"geology","count":3},
+ "cabinets":[{"id":"geo-tall","name":"Mineral cabinet","kind":"tall","slots":3},{"id":"geo-shelf","name":"Fossil shelf","kind":"shelf","slots":3}]},
+{"id":"history","name":"Little histories room","background_asset_id":"PM-005","unlock":{"category":"history","count":3},
+ "cabinets":[{"id":"his-tall","name":"Archive cabinet","kind":"tall","slots":3},{"id":"his-table","name":"Curiosity case","kind":"tabletop","slots":2}]}
+]
