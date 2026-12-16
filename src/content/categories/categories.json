@@ -1,0 +1,8 @@
+[
+{"id":"nature","name":"Nature Cabinet","description":"Flowers, leaves, shells, feathers, and botanical discoveries."},
+{"id":"geology","name":"Earth and Stone","description":"Minerals, fossils, rocks, and geological curiosities."},
+{"id":"history","name":"Little Histories","description":"Historical objects, old tools, maps, and everyday artifacts."},
+{"id":"art","name":"Art and Craft","description":"Small artworks, handmade objects, and artistic curiosities."},
+{"id":"science","name":"Curious Science","description":"Scientific instruments and interesting natural phenomena."},
+{"id":"mysteries","name":"Unusual Things","description":"Rare curiosities, unusual objects, and mysterious discoveries."}
+]
