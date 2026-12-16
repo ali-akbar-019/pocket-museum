@@ -1,0 +1,495 @@
+[
+ {
+  "id": "pressed-wildflower",
+  "name": "Pressed blue wildflower",
+  "category_id": "nature",
+  "description": "A flat, papery flower kept between book pages until its colour settled.",
+  "historical_information": "Flower pressing became a popular parlour hobby in Victorian Britain.",
+  "interesting_facts": [
+   "Blue pigments fade quickly, so pressed blues are prized."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-007",
+  "related_object_ids": [
+   "maple-leaf",
+   "dried-mushroom"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "maple-leaf",
+  "name": "Maple leaf",
+  "category_id": "nature",
+  "description": "A five-pointed leaf with a warm autumn red edge.",
+  "historical_information": "Maple trees have been tapped for sap by Indigenous peoples of North America for centuries.",
+  "interesting_facts": [
+   "The red colour appears as green chlorophyll breaks down."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-007",
+  "related_object_ids": [
+   "acorn",
+   "pressed-wildflower"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "spiral-seashell",
+  "name": "Spiral seashell",
+  "category_id": "nature",
+  "description": "A coiled shell once home to a sea snail.",
+  "historical_information": "Shells have served as tools, jewellery and even money in many cultures.",
+  "interesting_facts": [
+   "Most shells spiral in a right-handed direction."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-007",
+  "related_object_ids": [
+   "ammonite"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "butterfly-specimen",
+  "name": "Butterfly specimen",
+  "category_id": "nature",
+  "description": "A pinned butterfly with delicate, scaled wings.",
+  "historical_information": "Collecting butterflies was a major pursuit of Victorian naturalists.",
+  "interesting_facts": [
+   "The wings are covered in thousands of tiny overlapping scales."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-007",
+  "related_object_ids": [
+   "feather"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "feather",
+  "name": "Tiny bird feather",
+  "category_id": "nature",
+  "description": "A soft, small feather with fine barbs.",
+  "historical_information": "Naturalists studied feathers to classify birds and understand flight.",
+  "interesting_facts": [
+   "A single feather can have over a million tiny barbules."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-007",
+  "related_object_ids": [
+   "butterfly-specimen"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "pine-cone",
+  "name": "Pine cone",
+  "category_id": "nature",
+  "description": "A woody cone with tight, overlapping scales.",
+  "historical_information": "Pine cones protect seeds until conditions are right to release them.",
+  "interesting_facts": [
+   "Some cones open only after the heat of a forest fire."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-007",
+  "related_object_ids": [
+   "acorn"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "dried-mushroom",
+  "name": "Dried mushroom",
+  "category_id": "nature",
+  "description": "A small mushroom preserved by drying.",
+  "historical_information": "Drying has preserved foods and fungi for thousands of years.",
+  "interesting_facts": [
+   "The mushroom you see is only the fruiting body of a larger underground network."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-007",
+  "related_object_ids": [
+   "pressed-wildflower"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "acorn",
+  "name": "Small acorn",
+  "category_id": "nature",
+  "description": "A smooth nut with a rough little cap.",
+  "historical_information": "Oaks were sacred to many ancient European peoples.",
+  "interesting_facts": [
+   "An oak may not produce acorns until it is decades old."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-007",
+  "related_object_ids": [
+   "maple-leaf",
+   "pine-cone"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "amethyst",
+  "name": "Amethyst cluster",
+  "category_id": "geology",
+  "description": "A cluster of purple quartz crystals.",
+  "historical_information": "Ancient Greeks wore amethyst believing it prevented drunkenness.",
+  "interesting_facts": [
+   "Its purple colour comes from iron and natural radiation."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-008",
+  "related_object_ids": [
+   "quartz-point",
+   "geode"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "quartz-point",
+  "name": "Clear quartz point",
+  "category_id": "geology",
+  "description": "A clear, six-sided crystal ending in a point.",
+  "historical_information": "Quartz crystals keep time in watches because they vibrate steadily.",
+  "interesting_facts": [
+   "Quartz is one of the most abundant minerals in Earth's crust."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-008",
+  "related_object_ids": [
+   "amethyst",
+   "rose-quartz"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "geode",
+  "name": "Opened geode",
+  "category_id": "geology",
+  "description": "A round rock split open to show crystals inside.",
+  "historical_information": "Geodes form when minerals crystallise inside hollow pockets in rock.",
+  "interesting_facts": [
+   "Crystals inside can take thousands of years to grow."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-008",
+  "related_object_ids": [
+   "amethyst",
+   "agate"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "trilobite",
+  "name": "Trilobite fossil",
+  "category_id": "geology",
+  "description": "The stone imprint of an ancient sea creature with a segmented shell.",
+  "historical_information": "Trilobites lived for about 270 million years before dying out.",
+  "interesting_facts": [
+   "Some had eyes made of crystal lenses."
+  ],
+  "rarity": "rare",
+  "image_asset_id": "PM-008",
+  "related_object_ids": [
+   "ammonite"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "ammonite",
+  "name": "Ammonite fossil",
+  "category_id": "geology",
+  "description": "A spiral fossil of an extinct shelled sea animal.",
+  "historical_information": "Ammonites vanished with the dinosaurs 66 million years ago.",
+  "interesting_facts": [
+   "Their coiled shells inspired the name from the Egyptian god Ammon."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-008",
+  "related_object_ids": [
+   "trilobite",
+   "spiral-seashell"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "agate",
+  "name": "Polished agate",
+  "category_id": "geology",
+  "description": "A smooth stone with soft bands of colour.",
+  "historical_information": "Agate has been carved into beads and seals for thousands of years.",
+  "interesting_facts": [
+   "Its bands form layer by layer as mineral-rich water seeps in."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-008",
+  "related_object_ids": [
+   "geode"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "meteorite",
+  "name": "Meteorite fragment",
+  "category_id": "geology",
+  "description": "A dark, dense piece of rock that fell from space.",
+  "historical_information": "Meteorites are leftovers from the early solar system.",
+  "interesting_facts": [
+   "Some contain iron older than the Earth itself."
+  ],
+  "rarity": "rare",
+  "image_asset_id": "PM-008",
+  "related_object_ids": [
+   "strange-fossil"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "rose-quartz",
+  "name": "Rose quartz",
+  "category_id": "geology",
+  "description": "A pale pink, softly cloudy stone.",
+  "historical_information": "Rose quartz beads from Mesopotamia are about 7,000 years old.",
+  "interesting_facts": [
+   "Its pink tint is thought to come from tiny mineral fibres."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-008",
+  "related_object_ids": [
+   "quartz-point"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "pocket-compass",
+  "name": "Brass pocket compass",
+  "category_id": "history",
+  "description": "A small brass compass that always points north.",
+  "historical_information": "Magnetic compasses were first used for navigation in China.",
+  "interesting_facts": [
+   "A compass needle follows Earth's magnetic field, not the geographic pole."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-009",
+  "related_object_ids": [
+   "brass-telescope",
+   "old-map"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "pocket-watch",
+  "name": "Antique pocket watch",
+  "category_id": "history",
+  "description": "A wind-up watch carried in a waistcoat pocket.",
+  "historical_information": "Pocket watches were common until wristwatches spread after World War I.",
+  "interesting_facts": [
+   "Railways pushed watchmakers to make timekeeping far more accurate."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-009",
+  "related_object_ids": [
+   "iron-key"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "iron-key",
+  "name": "Old iron key",
+  "category_id": "history",
+  "description": "A heavy key with an ornate bow.",
+  "historical_information": "Keys like this once locked chests, doors and gates across Europe.",
+  "interesting_facts": [
+   "Some skeleton keys opened many locks of the same design."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-009",
+  "related_object_ids": [
+   "pocket-watch",
+   "ink-bottle"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "brass-telescope",
+  "name": "Small brass telescope",
+  "category_id": "history",
+  "description": "A collapsible telescope that slides out in sections.",
+  "historical_information": "Sailors used spyglasses to spot land and ships long before binoculars.",
+  "interesting_facts": [
+   "Galileo's improved telescope in 1609 changed astronomy."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-009",
+  "related_object_ids": [
+   "pocket-compass",
+   "prism"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "ink-bottle",
+  "name": "Vintage ink bottle",
+  "category_id": "history",
+  "description": "A small glass bottle that once held writing ink.",
+  "historical_information": "Before ballpoint pens, writers dipped nibs into bottles like this.",
+  "interesting_facts": [
+   "Iron gall ink slowly darkens and can eat into paper over centuries."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-009",
+  "related_object_ids": [
+   "iron-key",
+   "old-map"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "antique-coin",
+  "name": "Antique coin",
+  "category_id": "history",
+  "description": "A worn coin with a faint portrait.",
+  "historical_information": "Coins let rulers spread their image across entire kingdoms.",
+  "interesting_facts": [
+   "Coins buried in hoards often reveal the date of a long-ago conflict."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-009",
+  "related_object_ids": [
+   "pocket-watch"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "old-map",
+  "name": "Folded old map",
+  "category_id": "history",
+  "description": "A creased map with hand-drawn coastlines.",
+  "historical_information": "Mapmakers once added sea monsters to unexplored waters.",
+  "interesting_facts": [
+   "Folding maps made travel easier but wore out along the creases."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-009",
+  "related_object_ids": [
+   "pocket-compass"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "ceramic-figurine",
+  "name": "Ceramic figurine",
+  "category_id": "art",
+  "description": "A small glazed figure, hand painted.",
+  "historical_information": "Porcelain figurines became fashionable collector pieces in the 1700s.",
+  "interesting_facts": [
+   "Glaze colours often change in the kiln, so painters work from memory of the result."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-MISSING",
+  "related_object_ids": [
+   "handmade-ornament"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "handmade-ornament",
+  "name": "Handmade ornament",
+  "category_id": "art",
+  "description": "A small decoration made by hand with patient stitches.",
+  "historical_information": "Handmade ornaments carry family traditions between generations.",
+  "interesting_facts": [
+   "No two hand-crafted pieces are exactly alike."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-MISSING",
+  "related_object_ids": [
+   "ceramic-figurine"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "vintage-postcard",
+  "name": "Vintage postcard",
+  "category_id": "art",
+  "description": "A postcard with a faded scene and a handwritten message.",
+  "historical_information": "Picture postcards boomed in the early 1900s as cheap, quick messages.",
+  "interesting_facts": [
+   "Messages written on postcards are small windows into ordinary lives."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-MISSING",
+  "related_object_ids": [
+   "old-map"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "prism",
+  "name": "Glass prism",
+  "category_id": "science",
+  "description": "A triangular glass block that splits light into colours.",
+  "historical_information": "Isaac Newton used prisms to show white light contains every colour.",
+  "interesting_facts": [
+   "The colours spread because each bends by a slightly different amount."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-MISSING",
+  "related_object_ids": [
+   "magnifying-glass"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "magnifying-glass",
+  "name": "Magnifying glass",
+  "category_id": "science",
+  "description": "A round lens in a brass rim with a wooden handle.",
+  "historical_information": "Lenses were used for reading and observation in the Middle Ages.",
+  "interesting_facts": [
+   "A curved lens bends light to make small details look larger."
+  ],
+  "rarity": "common",
+  "image_asset_id": "PM-MISSING",
+  "related_object_ids": [
+   "prism",
+   "brass-telescope"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "vintage-thermometer",
+  "name": "Vintage thermometer",
+  "category_id": "science",
+  "description": "A glass tube with a thin silver line and painted scale.",
+  "historical_information": "Fahrenheit built reliable mercury thermometers in the early 1700s.",
+  "interesting_facts": [
+   "Liquid rises in the tube because it expands as it warms."
+  ],
+  "rarity": "uncommon",
+  "image_asset_id": "PM-MISSING",
+  "related_object_ids": [
+   "magnifying-glass"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ },
+ {
+  "id": "strange-fossil",
+  "name": "Strange fossil",
+  "category_id": "mysteries",
+  "description": "A curled shape in stone that nobody can identify.",
+  "historical_information": "Unusual fossils have puzzled collectors since the earliest cabinets of curiosities.",
+  "interesting_facts": [
+   "Many fossils were once explained as dragon bones or giant snakes."
+  ],
+  "rarity": "rare",
+  "image_asset_id": "PM-MISSING",
+  "related_object_ids": [
+   "trilobite",
+   "meteorite"
+  ],
+  "discovery_condition": "Open a sealed specimen box in the Discovery Room."
+ }
+]

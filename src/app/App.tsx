@@ -1,12 +1,13 @@
 import { NavLink, Route, Routes } from 'react-router-dom'
-import cats from '../content/categories/categories.json'
 import { ArtPlaceholder } from '../components/ArtPlaceholder'
-import { localStorageService } from '../lib/storage'
+import { useSave } from './useSave'
+import { DiscoveryRoom } from '../features/discovery/DiscoveryRoom'
+import { CollectionsPage } from '../features/collections/CollectionsPage'
+import { ObjectDetail } from '../features/objects/ObjectDetail'
 
 const pages = [['/', 'Entrance'], ['/museum', 'Museum floor'], ['/collections', 'Collections'], ['/studio', 'Exhibition studio'], ['/discover', 'Discovery room'], ['/settings', 'Settings']]
 
-function Entrance() {
-  const { save, available } = localStorageService.load()
+function Entrance({ save, available }: { save: { discovered_object_ids: string[] }; available: boolean }) {
   const returning = save.discovered_object_ids.length > 0
   return <section className="hero">
     <div>
@@ -19,22 +20,21 @@ function Entrance() {
   </section>
 }
 const Stub = ({ title, note }: { title: string; note: string }) => <section className="plate"><h2>{title}</h2><p>{note}</p></section>
-function Collections() {
-  return <section><h2>Collections</h2><ul className="grid">{cats.map(c => <li key={c.id} className="plate"><h3>{c.name}</h3><p>{c.description}</p></li>)}</ul></section>
-}
-
 export default function App() {
+  const { save, available, update } = useSave()
   return <>
     <a className="skip" href="#main">Skip to content</a>
     <nav className="nav" aria-label="Museum"><span className="brand">Pocket Museum</span>
       {pages.map(([to, label]) => <NavLink key={to} to={to} end>{label}</NavLink>)}
     </nav>
     <main id="main"><Routes>
-      <Route path="/" element={<Entrance />} />
+      <Route path="/" element={<Entrance save={save} available={available} />} />
       <Route path="/museum" element={<Stub title="Museum floor" note="Rooms and cabinets arrive in phase 2." />} />
-      <Route path="/collections" element={<Collections />} />
+      <Route path="/collections" element={<CollectionsPage save={save} />} />
       <Route path="/studio" element={<Stub title="Exhibition studio" note="Exhibition builder arrives in phase 4." />} />
-      <Route path="/discover" element={<Stub title="Discovery room" note="Object discovery arrives in phase 3." />} />
+      <Route path="/discover" element={<DiscoveryRoom save={save} update={update} />
+      } />
+      <Route path="/object/:id" element={<ObjectDetail save={save} update={update} />} />
       <Route path="/settings" element={<Stub title="Settings" note="Save export, import, and accessibility options arrive in phase 6." />} />
     </Routes></main>
   </>
