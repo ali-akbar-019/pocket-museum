@@ -25,3 +25,13 @@ describe('custom collections', () => {
     expect(deleteCollection(s, 'c').collections).toEqual([])
   })
 })
+import objects from '../src/content/objects/objects.json'
+import { comparisonRows } from '../src/features/objects/compare'
+import type { MuseumObject } from '../src/features/objects/logic'
+describe('comparison', () => {
+  it('lines up two objects and counts shared relations', () => {
+    const O = objects as MuseumObject[]; const g = (id: string) => O.find(o => o.id === id)!
+    const rows = comparisonRows(g('acorn'), g('maple-leaf'), id => id)
+    expect(rows[0]).toEqual(['Category', 'nature', 'nature']); expect(rows.find(r => r[0] === 'Related objects shared')).toEqual(['Related objects shared', '0', '0'])
+  })
+})

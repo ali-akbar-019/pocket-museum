@@ -8,9 +8,11 @@ import { ExhibitionStudio } from '../features/exhibitions/ExhibitionStudio'
 import { MuseumFloor } from '../features/museum/MuseumFloor'
 import { DecoratePage } from '../features/customization/DecoratePage'
 import { SettingsPage } from '../features/settings/SettingsPage'
+import { VisitorMode } from '../features/museum/VisitorMode'
+import { ComparePage } from '../features/objects/ComparePage'
 import { ObjectDetail } from '../features/objects/ObjectDetail'
 
-const pages = [['/', 'Entrance'], ['/museum', 'Museum floor'], ['/collections', 'Collections'], ['/studio', 'Exhibition studio'], ['/decorate', 'Decorate'], ['/discover', 'Discovery room'], ['/settings', 'Settings']]
+const pages = [['/', 'Entrance'], ['/museum', 'Museum floor'], ['/collections', 'Collections'], ['/studio', 'Exhibition studio'], ['/decorate', 'Decorate'], ['/compare', 'Compare'], ['/visit', 'Visitor mode'], ['/discover', 'Discovery room'], ['/settings', 'Settings']]
 
 function Entrance({ save, available }: { save: { discovered_object_ids: string[] }; available: boolean }) {
   const returning = save.discovered_object_ids.length > 0
@@ -38,6 +40,8 @@ export default function App() {
       <Route path="/museum" element={<MuseumFloor save={save} update={update} />} />
       <Route path="/collections" element={<CollectionsPage save={save} update={update} />} />
       <Route path="/decorate" element={<DecoratePage save={save} update={update} />} />
+      <Route path="/compare" element={<ComparePage save={save} />} />
+      <Route path="/visit" element={<VisitorMode save={save} />} />
       <Route path="/studio" element={<ExhibitionStudio save={save} update={update} />} />
       <Route path="/discover" element={<DiscoveryRoom save={save} update={update} />
       } />

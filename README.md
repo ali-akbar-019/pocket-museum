@@ -18,6 +18,7 @@ npm run build    # type-check and production build
 - Museum floor with four rooms, unlocked by discoveries, and display cabinets
 - Exhibition studio with 6-slot themed exhibitions
 - Decorations that unlock as you collect, plus collection milestones
+- Visitor mode (read-only tour) and side-by-side object comparison
 - Settings: reduced motion, text size, save export and import, reset
 
 ## Saves

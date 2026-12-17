@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Visitor mode and object comparison
+
 ## 0.1.0
 - Foundation, design tokens, responsive navigation, museum entrance
 - 30-object catalog, discovery room, search, filters, object pages with curator notes
