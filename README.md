@@ -21,6 +21,10 @@ npm run build    # type-check and production build
 - Visitor mode (read-only tour) and side-by-side object comparison
 - Settings: reduced motion, text size, save export and import, reset
 
+## Deploying
+
+The build is static and uses hash routing with a relative base, so it works on any static host. Pushing to `main` runs CI and, with GitHub Pages set to "GitHub Actions" in repository settings, deploys `dist`.
+
 ## Saves
 
 Progress lives in `localStorage` under `pocket-museum:save`, with a `schema_version`. Imports are validated (`src/lib/storage/validate.ts`) and a rejected file never changes current progress. To change the save format, bump `CURRENT_SCHEMA_VERSION` and add a migration step in `validateSave`.

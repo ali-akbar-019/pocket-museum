@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- CI and GitHub Pages workflows, issue and pull request templates
 - Curator welcome on first visit, per-collection export, manual testing checklist
 - Artwork manifest and automatic loading with placeholders
 - Visitor mode and object comparison
