@@ -22,7 +22,7 @@ export function DiscoveryRoom({ save, update }: { save: MuseumSave; update: (f: 
     <p>{p.found} of {p.total} objects found.</p>
     {p.remaining === 0 ? <p>You have found everything in the catalog. More packs may come later.</p>
       : <button className="btn" onClick={open}>Open a sealed specimen box</button>}
-    <div aria-live="polite">{found && <article className="plate" style={{ marginTop: 16 }}>
+    <div aria-live="polite">{found && <article key={found.id} className="plate reveal" style={{ marginTop: 16 }}>
       <h3>You found: {found.name}</h3>
       <ArtPlaceholder assetId={found.image_asset_id} label={found.name} />
       <p>{found.description}</p>

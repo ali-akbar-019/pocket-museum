@@ -2,6 +2,7 @@
 
 ## Unreleased
 - Visitor mode and object comparison
+- Gentle page, reveal and cabinet-focus motion (disabled by reduced motion)
 
 ## 0.1.0
 - Foundation, design tokens, responsive navigation, museum entrance
