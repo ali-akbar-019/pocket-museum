@@ -2,6 +2,7 @@ import { useState } from 'react'
 import objects from '../../content/objects/objects.json'
 import cats from '../../content/categories/categories.json'
 import { filterObjects, progress, type MuseumObject, type SortKey } from '../objects/logic'
+import { reached } from '../customization/milestones'
 import type { MuseumSave } from '../../lib/storage'
 const all = objects as MuseumObject[]
 export function CollectionsPage({ save }: { save: MuseumSave }) {
@@ -11,6 +12,7 @@ export function CollectionsPage({ save }: { save: MuseumSave }) {
   return <section>
     <h2>Collections</h2>
     <p>{p.found} of {p.total} discovered, {p.remaining} still to find.</p>
+    {reached(all, save, cats).length > 0 && <p><strong>Milestones:</strong> {reached(all, save, cats).map(m => m.label).join('; ')}.</p>}
     <div role="search" style={{ display: 'flex', gap: 8, flexWrap: 'wrap', margin: '12px 0' }}>
       <label>Search <input type="search" value={query} onChange={e => setQuery(e.target.value)} /></label>
       <label>Category <select value={category} onChange={e => setCategory(e.target.value)}>

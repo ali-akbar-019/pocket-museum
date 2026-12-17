@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import roomsData from '../../content/rooms/rooms.json'
 import objects from '../../content/objects/objects.json'
-import { ArtPlaceholder } from '../../components/ArtPlaceholder'
+import { Scene } from '../customization/Scene'
 import type { MuseumObject } from '../objects/logic'
 import type { MuseumSave } from '../../lib/storage'
 import { cabinetSlots, cabinetState, placeInCabinet, unlockProgress, type Room } from './logic'
@@ -18,7 +18,7 @@ export function MuseumFloor({ save, update }: { save: MuseumSave; update: (f: (s
         <button aria-pressed={r.id === roomId} disabled={!u.unlocked} onClick={() => setRoomId(r.id)}>
           {r.name}{!u.unlocked && ` (locked: find ${u.need - u.have} more ${r.unlock!.category} objects)`}</button></li> })}
     </ul></nav>
-    <ArtPlaceholder assetId={room.background_asset_id} label={room.name} />
+    <Scene save={save} assetId={room.background_asset_id} label={room.name} />
     {shown.length === 0 && <p>Your cabinets are empty. Discover objects, then choose what goes on show.</p>}
     <ul className="grid">{room.cabinets.map(c => { const slots = cabinetSlots(save, room.id, c); const st = cabinetState(slots)
       return <li key={c.id} className="plate">
