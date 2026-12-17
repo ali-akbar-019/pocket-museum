@@ -3,9 +3,10 @@ import objects from '../../content/objects/objects.json'
 import cats from '../../content/categories/categories.json'
 import { filterObjects, progress, type MuseumObject, type SortKey } from '../objects/logic'
 import { reached } from '../customization/milestones'
+import { CustomCollections } from './CustomCollections'
 import type { MuseumSave } from '../../lib/storage'
 const all = objects as MuseumObject[]
-export function CollectionsPage({ save }: { save: MuseumSave }) {
+export function CollectionsPage({ save, update }: { save: MuseumSave; update: (f: (s: MuseumSave) => MuseumSave) => void }) {
   const [query, setQuery] = useState(''); const [category, setCategory] = useState(''); const [sort, setSort] = useState<SortKey>('name')
   const list = filterObjects(all, save, { query, category: category || undefined, sort })
   const p = progress(all, save)
@@ -26,5 +27,6 @@ export function CollectionsPage({ save }: { save: MuseumSave }) {
       {list.map(o => <li key={o.id} className="plate"><h3><a href={`#/object/${o.id}`}>{o.name}</a></h3><p>{o.description}</p></li>)}
       {!query && list.length > 0 && Array.from({ length: Math.min(p.remaining, 3) }, (_, i) => <li key={i} className="plate" style={{ opacity: .6 }}><h3>Undiscovered</h3><p>Still waiting to be found.</p></li>)}
     </ul>
+    <CustomCollections save={save} update={update} />
   </section>
 }

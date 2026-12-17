@@ -1,10 +1,41 @@
 # Pocket Museum
 
-A little place for wonderful things. Frontend-first (React, TypeScript, Vite), local save, no backend.
+A little place for wonderful things. Discover objects, read their stories, organise collections, build exhibitions and decorate your own miniature museum. Everything runs in the browser and saves locally. No account, no daily rewards, no backend.
+
+## Run it
 
 ```
 npm install
-npm run dev
+npm run dev      # development server
+npm test         # unit tests
+npm run build    # type-check and production build
 ```
 
-License: MIT
+## What is in it
+
+- 30 objects across 6 categories (`src/content/objects`, `src/content/categories`)
+- Discovery room, searchable collections, object pages with curator notes, custom collections
+- Museum floor with four rooms, unlocked by discoveries, and display cabinets
+- Exhibition studio with 6-slot themed exhibitions
+- Decorations that unlock as you collect, plus collection milestones
+- Settings: reduced motion, text size, save export and import, reset
+
+## Saves
+
+Progress lives in `localStorage` under `pocket-museum:save`, with a `schema_version`. Imports are validated (`src/lib/storage/validate.ts`) and a rejected file never changes current progress. To change the save format, bump `CURRENT_SCHEMA_VERSION` and add a migration step in `validateSave`.
+
+## Artwork
+
+The app ships with labelled placeholders (see `ArtPlaceholder`). Generate art from the prompts in the product spec (PM-001 to PM-015), place files in `public/assets/`, and replace the placeholder usages. Never bake text into object art.
+
+## Accessibility
+
+Keyboard-operable controls, visible focus, skip link, live regions for discoveries, reduced motion, scalable text, and no colour-only status. Slots use selects and buttons rather than drag and drop.
+
+## Adding content
+
+Add an object to `src/content/objects/objects.json` (unique `id`, valid `category_id`, `related_object_ids` that exist). The tests check ids, categories and counts.
+
+## Licence
+
+MIT, see `LICENSE`.

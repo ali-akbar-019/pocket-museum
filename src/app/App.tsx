@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { NavLink, Route, Routes } from 'react-router-dom'
 import { ArtPlaceholder } from '../components/ArtPlaceholder'
 import { useSave } from './useSave'
@@ -6,6 +7,7 @@ import { CollectionsPage } from '../features/collections/CollectionsPage'
 import { ExhibitionStudio } from '../features/exhibitions/ExhibitionStudio'
 import { MuseumFloor } from '../features/museum/MuseumFloor'
 import { DecoratePage } from '../features/customization/DecoratePage'
+import { SettingsPage } from '../features/settings/SettingsPage'
 import { ObjectDetail } from '../features/objects/ObjectDetail'
 
 const pages = [['/', 'Entrance'], ['/museum', 'Museum floor'], ['/collections', 'Collections'], ['/studio', 'Exhibition studio'], ['/decorate', 'Decorate'], ['/discover', 'Discovery room'], ['/settings', 'Settings']]
@@ -25,6 +27,7 @@ function Entrance({ save, available }: { save: { discovered_object_ids: string[]
 const Stub = ({ title, note }: { title: string; note: string }) => <section className="plate"><h2>{title}</h2><p>{note}</p></section>
 export default function App() {
   const { save, available, update } = useSave()
+  useEffect(() => { const r = document.documentElement; r.style.setProperty('--text-scale', String(save.settings.textScale)); r.dataset.reducedMotion = String(save.settings.reducedMotion) }, [save.settings])
   return <>
     <a className="skip" href="#main">Skip to content</a>
     <nav className="nav" aria-label="Museum"><span className="brand">Pocket Museum</span>
@@ -33,13 +36,13 @@ export default function App() {
     <main id="main"><Routes>
       <Route path="/" element={<Entrance save={save} available={available} />} />
       <Route path="/museum" element={<MuseumFloor save={save} update={update} />} />
-      <Route path="/collections" element={<CollectionsPage save={save} />} />
+      <Route path="/collections" element={<CollectionsPage save={save} update={update} />} />
       <Route path="/decorate" element={<DecoratePage save={save} update={update} />} />
       <Route path="/studio" element={<ExhibitionStudio save={save} update={update} />} />
       <Route path="/discover" element={<DiscoveryRoom save={save} update={update} />
       } />
       <Route path="/object/:id" element={<ObjectDetail save={save} update={update} />} />
-      <Route path="/settings" element={<Stub title="Settings" note="Save export, import, and accessibility options arrive in phase 6." />} />
+      <Route path="/settings" element={<SettingsPage save={save} update={update} available={available} />} />
     </Routes></main>
   </>
 }
