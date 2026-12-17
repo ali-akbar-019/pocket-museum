@@ -42,3 +42,15 @@ describe('art manifest', () => {
     expect(Object.keys(manifest)).toContain('PM-001')
   })
 })
+import { exportCollection } from '../src/features/collections/exportCollection'
+describe('collection export', () => {
+  it('lists object ids and names', () => {
+    const r = exportCollection({ id: 'c', name: 'Fav', description: '', object_ids: ['acorn'], created_at: '' }, () => 'Small acorn')
+    expect(r.objects).toEqual([{ id: 'acorn', name: 'Small acorn' }]); expect(r.name).toBe('Fav')
+  })
+  it('keeps the intro flag through validation and rejects a bad one', () => {
+    const ok = validateSave({ ...emptySave(), settings: { reducedMotion: false, textScale: 1, seenIntro: true } })
+    expect(ok.ok && ok.save.settings.seenIntro).toBe(true)
+    expect(validateSave({ ...emptySave(), settings: { reducedMotion: false, textScale: 1, seenIntro: 'x' } }).ok).toBe(false)
+  })
+})

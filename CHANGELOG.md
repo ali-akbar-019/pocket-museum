@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+- Curator welcome on first visit, per-collection export, manual testing checklist
+- Artwork manifest and automatic loading with placeholders
 - Visitor mode and object comparison
 - Gentle page, reveal and cabinet-focus motion (disabled by reduced motion)
 

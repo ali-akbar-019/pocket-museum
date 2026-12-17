@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { NavLink, Route, Routes } from 'react-router-dom'
 import { ArtPlaceholder } from '../components/ArtPlaceholder'
 import { useSave } from './useSave'
+import type { MuseumSave } from '../lib/storage'
 import { DiscoveryRoom } from '../features/discovery/DiscoveryRoom'
 import { CollectionsPage } from '../features/collections/CollectionsPage'
 import { ExhibitionStudio } from '../features/exhibitions/ExhibitionStudio'
@@ -14,7 +15,7 @@ import { ObjectDetail } from '../features/objects/ObjectDetail'
 
 const pages = [['/', 'Entrance'], ['/museum', 'Museum floor'], ['/collections', 'Collections'], ['/studio', 'Exhibition studio'], ['/decorate', 'Decorate'], ['/compare', 'Compare'], ['/visit', 'Visitor mode'], ['/discover', 'Discovery room'], ['/settings', 'Settings']]
 
-function Entrance({ save, available }: { save: { discovered_object_ids: string[] }; available: boolean }) {
+function Entrance({ save, available, update }: { save: MuseumSave; available: boolean; update: (f: (s: MuseumSave) => MuseumSave) => void }) {
   const returning = save.discovered_object_ids.length > 0
   return <section className="hero">
     <div>
@@ -23,7 +24,14 @@ function Entrance({ save, available }: { save: { discovered_object_ids: string[]
       <a className="btn" href="#/discover">{returning ? 'Find something new' : 'Open the discovery room'}</a>
       {!available && <p role="alert">Storage is unavailable, so progress may not persist.</p>}
     </div>
-    <ArtPlaceholder assetId="PM-002" label="Museum entrance" />
+    <div>
+      <ArtPlaceholder assetId="PM-002" label="Museum entrance" />
+      {!returning && !save.settings.seenIntro && <aside className="plate" style={{ marginTop: 16 }} aria-label="Welcome from the curator">
+        <ArtPlaceholder assetId="PM-006" label="The museum curator" />
+        <p>Hello, and welcome. I look after this little museum. Open a specimen box in the Discovery room to find your first object, and I will keep it safe for you.</p>
+        <button onClick={() => update(s => ({ ...s, settings: { ...s.settings, seenIntro: true } }))}>Thanks, I will take a look</button>
+      </aside>}
+    </div>
   </section>
 }
 const Stub = ({ title, note }: { title: string; note: string }) => <section className="plate"><h2>{title}</h2><p>{note}</p></section>
@@ -36,7 +44,7 @@ export default function App() {
       {pages.map(([to, label]) => <NavLink key={to} to={to} end>{label}</NavLink>)}
     </nav>
     <main id="main"><Routes>
-      <Route path="/" element={<Entrance save={save} available={available} />} />
+      <Route path="/" element={<Entrance save={save} available={available} update={update} />} />
       <Route path="/museum" element={<MuseumFloor save={save} update={update} />} />
       <Route path="/collections" element={<CollectionsPage save={save} update={update} />} />
       <Route path="/decorate" element={<DecoratePage save={save} update={update} />} />

@@ -4,6 +4,7 @@
 "PM-003":{"name":"Botanical Collection Room","file":"backgrounds/botanical-room.webp"},
 "PM-004":{"name":"Geology and Fossil Room","file":"backgrounds/geology-room.webp"},
 "PM-005":{"name":"History and Curiosities Room","file":"backgrounds/history-room.webp"},
+"PM-006":{"name":"Museum Curator Character","file":"characters/museum-curator.png"},
 "PM-012":{"name":"Discovery Desk","file":"backgrounds/discovery-desk.webp"},
 "PM-015":{"name":"Museum Title Artwork","file":"backgrounds/museum-title-artwork.webp"}
 }

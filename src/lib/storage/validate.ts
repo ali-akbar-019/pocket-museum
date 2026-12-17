@@ -17,7 +17,7 @@ export function validateSave(input: unknown): ValidateResult {
   if (!Array.isArray(exhibitions) || !exhibitions.every(e => isRec(e) && typeof e.id === 'string' && typeof e.name === 'string' && Array.isArray(e.display_layout) && e.display_layout.every(x => x === null || typeof x === 'string'))) return bad('The exhibitions are invalid.')
   if (!Array.isArray(rooms) || !rooms.every(r => isRec(r) && typeof r.room_id === 'string' && isRec(r.cabinets) && Object.values(r.cabinets).every(c => Array.isArray(c) && c.every(x => x === null || typeof x === 'string')))) return bad('The museum rooms are invalid.')
   if (!isRec(curator_notes) || !Object.values(curator_notes).every(n => typeof n === 'string')) return bad('The curator notes are invalid.')
-  if (!isRec(settings) || typeof settings.reducedMotion !== 'boolean' || typeof settings.textScale !== 'number' || settings.textScale < 0.8 || settings.textScale > 1.6) return bad('The settings are invalid.')
+  if (!isRec(settings) || typeof settings.reducedMotion !== 'boolean' || typeof settings.textScale !== 'number' || settings.textScale < 0.8 || settings.textScale > 1.6 || (settings.seenIntro !== undefined && typeof settings.seenIntro !== 'boolean')) return bad('The settings are invalid.')
   // Version 1 is current, so no migration steps yet. Add `if (v < 2) {...}` blocks here when the schema changes.
   return { ok: true, save: {
     schema_version: CURRENT_SCHEMA_VERSION,
@@ -27,6 +27,6 @@ export function validateSave(input: unknown): ValidateResult {
     exhibitions: exhibitions.map(e => ({ description: '', theme: 'Mixed curiosities', object_ids: [], created_at: '', updated_at: '', ...e })) as MuseumSave['exhibitions'],
     rooms: rooms as MuseumSave['rooms'],
     curator_notes: curator_notes as Record<string, string>,
-    settings: { reducedMotion: settings.reducedMotion, textScale: settings.textScale },
+    settings: { reducedMotion: settings.reducedMotion, textScale: settings.textScale, ...(settings.seenIntro ? { seenIntro: true } : {}) },
   } }
 }
