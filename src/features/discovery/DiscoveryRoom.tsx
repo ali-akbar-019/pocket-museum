@@ -24,7 +24,7 @@ export function DiscoveryRoom({ save, update }: { save: MuseumSave; update: (f: 
       : <button className="btn" onClick={open}>Open a sealed specimen box</button>}
     <div aria-live="polite">{found && <article key={found.id} className="plate reveal" style={{ marginTop: 16 }}>
       <h3>You found: {found.name}</h3>
-      <ArtPlaceholder assetId={found.image_asset_id} label={found.name} />
+      <ArtPlaceholder assetId={found.image_asset_id} label={found.name} objectId={found.id} />
       <p>{found.description}</p>
       <p><small>{cats.find(c => c.id === found.category_id)?.name}, {found.rarity}</small></p>
       <a href={`#/object/${found.id}`}>Read its full entry</a>

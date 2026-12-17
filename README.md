@@ -27,7 +27,7 @@ Progress lives in `localStorage` under `pocket-museum:save`, with a `schema_vers
 
 ## Artwork
 
-The app ships with labelled placeholders (see `ArtPlaceholder`). Generate art from the prompts in the product spec (PM-001 to PM-015), place files in `public/assets/`, and replace the placeholder usages. Never bake text into object art.
+The app ships with labelled placeholders (see `ArtPlaceholder`). Generate art from the prompts in the product spec (PM-001 to PM-015) and `docs/art-prompts-extra.md`, then drop files into `public/assets/` (see the README there). Real images replace placeholders automatically, one file at a time. Never bake text into object art.
 
 ## Accessibility
 

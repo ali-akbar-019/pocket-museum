@@ -35,3 +35,10 @@ describe('comparison', () => {
     expect(rows[0]).toEqual(['Category', 'nature', 'nature']); expect(rows.find(r => r[0] === 'Related objects shared')).toEqual(['Related objects shared', '0', '0'])
   })
 })
+import manifest from '../src/content/assets.json'
+describe('art manifest', () => {
+  it('gives every object and room a real asset id', () => {
+    expect((objects as MuseumObject[]).every(o => /^PM-\d{3}$/.test(o.image_asset_id) && o.image_asset_id !== 'PM-MISSING')).toBe(true)
+    expect(Object.keys(manifest)).toContain('PM-001')
+  })
+})

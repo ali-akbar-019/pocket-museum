@@ -11,7 +11,7 @@ export function ObjectDetail({ save, update }: { save: MuseumSave; update: (f: (
   const related = o.related_object_ids.map(r => all.find(x => x.id === r)).filter((x): x is MuseumObject => !!x && isDiscovered(save, x.id))
   return <article>
     <h2>{o.name}</h2>
-    <ArtPlaceholder assetId={o.image_asset_id} label={o.name} />
+    <ArtPlaceholder assetId={o.image_asset_id} label={o.name} objectId={o.id} />
     <h3>About</h3><p>{o.description}</p>
     <h3>History</h3><p>{o.historical_information}</p>
     <h3>Interesting facts</h3><ul>{o.interesting_facts.map(f => <li key={f}>{f}</li>)}</ul>
