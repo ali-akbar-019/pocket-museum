@@ -22,6 +22,7 @@ export function MuseumFloor({ save, update }: { save: MuseumSave; update: (f: (s
     {shown.length === 0 && <p>Your cabinets are empty. Discover objects, then choose what goes on show.</p>}
     <ul className="grid">{room.cabinets.map(c => { const slots = cabinetSlots(save, room.id, c); const st = cabinetState(slots)
       return <li key={c.id} className="plate">
+        <img src={`${import.meta.env.BASE_URL}assets/props/cabinet-${c.kind}.png`} alt="" style={{ height: 120, width: 'auto', display: 'block' }} onError={e => { e.currentTarget.style.display = 'none' }} />
         <h3>{c.name}</h3><p>Status: {st.replace('_', ' ')} ({slots.filter(Boolean).length}/{c.slots})</p>
         {slots.map((id, i) => <p key={i}>
           <label>Slot {i + 1}{id && <> (<a href={`#/object/${id}`}>{nameOf(id)}</a>)</>}{' '}

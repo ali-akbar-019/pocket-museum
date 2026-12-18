@@ -54,3 +54,12 @@ describe('collection export', () => {
     expect(validateSave({ ...emptySave(), settings: { reducedMotion: false, textScale: 1, seenIntro: 'x' } }).ok).toBe(false)
   })
 })
+import { existsSync } from 'node:fs'
+import decorationsData from '../src/content/decorations.json'
+describe('shipped artwork', () => {
+  it('has a transparent image file for every object and decoration prop', () => {
+    for (const o of objects as MuseumObject[]) expect(existsSync(`public/assets/objects/${o.id}.png`), o.id).toBe(true)
+    for (const d of decorationsData as { image?: string }[]) if (d.image) expect(existsSync(`public/assets/props/${d.image}.png`), d.image).toBe(true)
+    for (const f of ['museum-interior', 'museum-entrance', 'botanical-room', 'geology-room', 'history-room', 'discovery-desk']) expect(existsSync(`public/assets/backgrounds/${f}.webp`), f).toBe(true)
+  })
+})

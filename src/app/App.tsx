@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { NavLink, Route, Routes } from 'react-router-dom'
 import { ArtPlaceholder } from '../components/ArtPlaceholder'
+import { Icon } from '../components/Icon'
 import { useSave } from './useSave'
 import type { MuseumSave } from '../lib/storage'
 import { DiscoveryRoom } from '../features/discovery/DiscoveryRoom'
@@ -13,6 +14,7 @@ import { VisitorMode } from '../features/museum/VisitorMode'
 import { ComparePage } from '../features/objects/ComparePage'
 import { ObjectDetail } from '../features/objects/ObjectDetail'
 
+const NAV_ICONS: Record<string, string> = { '/museum': 'cabinet', '/collections': 'notebook', '/studio': 'frame', '/discover': 'magnifying-glass', '/decorate': 'palette' }
 const pages = [['/', 'Entrance'], ['/museum', 'Museum floor'], ['/collections', 'Collections'], ['/studio', 'Exhibition studio'], ['/decorate', 'Decorate'], ['/compare', 'Compare'], ['/visit', 'Visitor mode'], ['/discover', 'Discovery room'], ['/settings', 'Settings']]
 
 function Entrance({ save, available, update }: { save: MuseumSave; available: boolean; update: (f: (s: MuseumSave) => MuseumSave) => void }) {
@@ -41,7 +43,7 @@ export default function App() {
   return <>
     <a className="skip" href="#main">Skip to content</a>
     <nav className="nav" aria-label="Museum"><span className="brand">Pocket Museum</span>
-      {pages.map(([to, label]) => <NavLink key={to} to={to} end>{label}</NavLink>)}
+      {pages.map(([to, label]) => <NavLink key={to} to={to} end>{NAV_ICONS[to] && <Icon name={NAV_ICONS[to]} size={20} />}{label}</NavLink>)}
     </nav>
     <main id="main"><Routes>
       <Route path="/" element={<Entrance save={save} available={available} update={update} />} />

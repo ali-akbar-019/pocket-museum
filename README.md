@@ -31,7 +31,7 @@ Progress lives in `localStorage` under `pocket-museum:save`, with a `schema_vers
 
 ## Artwork
 
-The app ships with labelled placeholders (see `ArtPlaceholder`). Generate art from the prompts in the product spec (PM-001 to PM-015) and `docs/art-prompts-extra.md`, then drop files into `public/assets/` (see the README there). Real images replace placeholders automatically, one file at a time. Never bake text into object art.
+The app ships with hand-painted art: 6 room backgrounds, 30 object illustrations, furniture and decoration props, and category icons, all in `public/assets/`. Real images replace placeholders automatically, and anything missing falls back to a labelled placeholder. Still without art: the curator character (`characters/museum-curator.png`), the title artwork and the paper texture. Prompts for them are in `docs/art-prompts-extra.md`. Never bake text into object art.
 
 ## Accessibility
 

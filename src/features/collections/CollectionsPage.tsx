@@ -2,6 +2,7 @@ import { useState } from 'react'
 import objects from '../../content/objects/objects.json'
 import cats from '../../content/categories/categories.json'
 import { filterObjects, progress, type MuseumObject, type SortKey } from '../objects/logic'
+import { Icon, CATEGORY_ICONS } from '../../components/Icon'
 import { reached } from '../customization/milestones'
 import { CustomCollections } from './CustomCollections'
 import type { MuseumSave } from '../../lib/storage'
@@ -14,6 +15,7 @@ export function CollectionsPage({ save, update }: { save: MuseumSave; update: (f
     <h2>Collections</h2>
     <p>{p.found} of {p.total} discovered, {p.remaining} still to find.</p>
     {reached(all, save, cats).length > 0 && <p><strong>Milestones:</strong> {reached(all, save, cats).map(m => m.label).join('; ')}.</p>}
+    <ul style={{ display: 'flex', gap: 16, flexWrap: 'wrap', padding: 0, listStyle: 'none' }}>{cats.map(c => { const cp = progress(all, save, c.id); return <li key={c.id}><Icon name={CATEGORY_ICONS[c.id]} />{c.name}: {cp.found}/{cp.total}</li> })}</ul>
     <div role="search" style={{ display: 'flex', gap: 8, flexWrap: 'wrap', margin: '12px 0' }}>
       <label>Search <input type="search" value={query} onChange={e => setQuery(e.target.value)} /></label>
       <label>Category <select value={category} onChange={e => setCategory(e.target.value)}>

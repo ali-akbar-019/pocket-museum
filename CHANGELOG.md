@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Real artwork: 6 backgrounds, 30 objects, furniture props and icons; four new decorations (stool, rug, clock, information stand)
 - Component tests that render the app and click through discovery, collections, exhibitions, intro and save import
 - CI and GitHub Pages workflows, issue and pull request templates
 - Curator welcome on first visit, per-collection export, manual testing checklist

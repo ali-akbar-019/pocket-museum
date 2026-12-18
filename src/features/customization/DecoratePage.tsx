@@ -15,6 +15,7 @@ export function DecoratePage({ save, update }: { save: MuseumSave; update: (f: (
       <legend>{SLOT_LABELS[slot]}</legend>
       <ul className="grid">{all.filter(d => d.slot === slot).map(d => { const open = isUnlocked(d, save); const on = save.decorations.includes(d.id)
         return <li key={d.id}>
+          {d.image && <img src={`${import.meta.env.BASE_URL}assets/props/${d.image}.png`} alt="" style={{ height: 56, width: 'auto', display: 'block' }} onError={ev => { ev.currentTarget.style.display = 'none' }} />}
           <strong>{d.name}</strong>{on && ' (in use)'}
           {!open && <p>Locked. {unlockText(d, save)}.</p>}
           {open && <p><button onClick={() => setPreview(d.id)}>Preview</button>{' '}

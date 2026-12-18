@@ -1,16 +1,128 @@
 [
-{"id":"wp-cream","name":"Cream stripe","slot":"wallpaper","unlock_count":0,"value":"#EFE3CB"},
-{"id":"wp-sage","name":"Sage leaf","slot":"wallpaper","unlock_count":5,"value":"#C9D2BC"},
-{"id":"wp-blue","name":"Dusty blue","slot":"wallpaper","unlock_count":10,"value":"#BFCDD2"},
-{"id":"wp-terracotta","name":"Terracotta wash","slot":"wallpaper","unlock_count":15,"value":"#E3C0AE"},
-{"id":"fl-oak","name":"Honey oak","slot":"floor","unlock_count":0,"value":"#B98F62"},
-{"id":"fl-walnut","name":"Dark walnut","slot":"floor","unlock_count":8,"value":"#6E4F38"},
-{"id":"fl-pine","name":"Pale pine","slot":"floor","unlock_count":12,"value":"#D3B58C"},
-{"id":"cab-oak","name":"Oak and brass","slot":"cabinet_style","unlock_count":0,"value":"#88684D"},
-{"id":"cab-walnut","name":"Walnut","slot":"cabinet_style","unlock_count":10,"value":"#5E4431"},
-{"id":"shelf-ledge","name":"Wall shelf","slot":"shelf","unlock_count":4},
-{"id":"plant-fern","name":"Potted fern","slot":"plant","unlock_count":3},
-{"id":"plant-vase","name":"Flower vase","slot":"plant","unlock_count":9},
-{"id":"lamp-brass","name":"Brass desk lamp","slot":"lamp","unlock_count":6},
-{"id":"frame-botanical","name":"Botanical frame","slot":"frame","unlock_count":7}
+ {
+  "id": "wp-cream",
+  "name": "Cream stripe",
+  "slot": "wallpaper",
+  "unlock_count": 0,
+  "value": "#EFE3CB"
+ },
+ {
+  "id": "wp-sage",
+  "name": "Sage leaf",
+  "slot": "wallpaper",
+  "unlock_count": 5,
+  "value": "#C9D2BC"
+ },
+ {
+  "id": "wp-blue",
+  "name": "Dusty blue",
+  "slot": "wallpaper",
+  "unlock_count": 10,
+  "value": "#BFCDD2"
+ },
+ {
+  "id": "wp-terracotta",
+  "name": "Terracotta wash",
+  "slot": "wallpaper",
+  "unlock_count": 15,
+  "value": "#E3C0AE"
+ },
+ {
+  "id": "fl-oak",
+  "name": "Honey oak",
+  "slot": "floor",
+  "unlock_count": 0,
+  "value": "#B98F62"
+ },
+ {
+  "id": "fl-walnut",
+  "name": "Dark walnut",
+  "slot": "floor",
+  "unlock_count": 8,
+  "value": "#6E4F38"
+ },
+ {
+  "id": "fl-pine",
+  "name": "Pale pine",
+  "slot": "floor",
+  "unlock_count": 12,
+  "value": "#D3B58C"
+ },
+ {
+  "id": "cab-oak",
+  "name": "Oak and brass",
+  "slot": "cabinet_style",
+  "unlock_count": 0,
+  "value": "#88684D"
+ },
+ {
+  "id": "cab-walnut",
+  "name": "Walnut",
+  "slot": "cabinet_style",
+  "unlock_count": 10,
+  "value": "#5E4431"
+ },
+ {
+  "id": "shelf-ledge",
+  "name": "Open shelf",
+  "slot": "shelf",
+  "unlock_count": 4,
+  "image": "cabinet-shelf"
+ },
+ {
+  "id": "plant-fern",
+  "name": "Potted fern",
+  "slot": "plant",
+  "unlock_count": 3,
+  "image": "fern"
+ },
+ {
+  "id": "plant-vase",
+  "name": "Flower vase",
+  "slot": "plant",
+  "unlock_count": 9,
+  "image": "flower-vase"
+ },
+ {
+  "id": "lamp-brass",
+  "name": "Brass desk lamp",
+  "slot": "lamp",
+  "unlock_count": 6,
+  "image": "brass-lamp"
+ },
+ {
+  "id": "frame-botanical",
+  "name": "Botanical frame",
+  "slot": "frame",
+  "unlock_count": 7,
+  "image": "framed-painting"
+ },
+ {
+  "id": "furn-stool",
+  "name": "Wooden stool",
+  "slot": "furniture",
+  "unlock_count": 5,
+  "image": "stool"
+ },
+ {
+  "id": "rug-round",
+  "name": "Woven round rug",
+  "slot": "rug",
+  "unlock_count": 11,
+  "image": "round-rug"
+ },
+ {
+  "id": "clock-wall",
+  "name": "Wall clock",
+  "slot": "clock",
+  "unlock_count": 13,
+  "image": "wall-clock"
+ },
+ {
+  "id": "furn-stand",
+  "name": "Information stand",
+  "slot": "furniture",
+  "unlock_count": 15,
+  "image": "info-stand"
+ }
 ]

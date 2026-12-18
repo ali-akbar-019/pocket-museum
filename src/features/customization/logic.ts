@@ -1,6 +1,6 @@
 import type { MuseumSave } from '../../lib/storage'
-export interface Decoration { id: string; name: string; slot: string; unlock_count: number; value?: string }
-export const SLOT_LABELS: Record<string, string> = { wallpaper: 'Wallpaper', floor: 'Floor', cabinet_style: 'Display cabinets', shelf: 'Shelves', plant: 'Decorative plants', lamp: 'Lamps', frame: 'Frames' }
+export interface Decoration { id: string; name: string; slot: string; unlock_count: number; value?: string; image?: string }
+export const SLOT_LABELS: Record<string, string> = { wallpaper: 'Wallpaper', floor: 'Floor', cabinet_style: 'Display cabinets', shelf: 'Shelves', plant: 'Decorative plants', lamp: 'Lamps', frame: 'Frames', rug: 'Rugs', clock: 'Clocks', furniture: 'Furniture' }
 const REQUIRED = ['wallpaper', 'floor', 'cabinet_style']
 export const isUnlocked = (d: Decoration, s: MuseumSave) => s.discovered_object_ids.length >= d.unlock_count
 export const unlockText = (d: Decoration, s: MuseumSave) => `Find ${d.unlock_count - s.discovered_object_ids.length} more objects to unlock`
