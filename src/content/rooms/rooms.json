@@ -1,10 +1,187 @@
 [
-{"id":"main","name":"Main hall","background_asset_id":"PM-001","unlock":null,
- "cabinets":[{"id":"main-tall","name":"Tall glass cabinet","kind":"tall","slots":3},{"id":"main-table","name":"Tabletop case","kind":"tabletop","slots":2},{"id":"main-shelf","name":"Open shelf","kind":"shelf","slots":3}]},
-{"id":"botanical","name":"Botanical room","background_asset_id":"PM-003","unlock":{"category":"nature","count":3},
- "cabinets":[{"id":"bot-tall","name":"Specimen cabinet","kind":"tall","slots":3},{"id":"bot-table","name":"Worktable case","kind":"tabletop","slots":2}]},
-{"id":"geology","name":"Earth and stone room","background_asset_id":"PM-004","unlock":{"category":"geology","count":3},
- "cabinets":[{"id":"geo-tall","name":"Mineral cabinet","kind":"tall","slots":3},{"id":"geo-shelf","name":"Fossil shelf","kind":"shelf","slots":3}]},
-{"id":"history","name":"Little histories room","background_asset_id":"PM-005","unlock":{"category":"history","count":3},
- "cabinets":[{"id":"his-tall","name":"Archive cabinet","kind":"tall","slots":3},{"id":"his-table","name":"Curiosity case","kind":"tabletop","slots":2}]}
+ {
+  "id": "main",
+  "name": "Main hall",
+  "background_asset_id": "PM-001",
+  "unlock": null,
+  "cabinets": [
+   {
+    "id": "main-tall",
+    "name": "Tall glass cabinet",
+    "kind": "tall",
+    "slots": 3,
+    "hotspot": {
+     "x": 31,
+     "y": 8,
+     "w": 15.5,
+     "h": 48
+    }
+   },
+   {
+    "id": "main-table",
+    "name": "Tabletop case",
+    "kind": "tabletop",
+    "slots": 2,
+    "hotspot": {
+     "x": 42,
+     "y": 49,
+     "w": 25,
+     "h": 18
+    }
+   },
+   {
+    "id": "main-shelf",
+    "name": "Open shelf",
+    "kind": "shelf",
+    "slots": 3,
+    "hotspot": {
+     "x": 88,
+     "y": 17,
+     "w": 12,
+     "h": 47
+    }
+   },
+   {
+    "id": "main-tall-2",
+    "name": "Second glass cabinet",
+    "kind": "tall",
+    "slots": 3,
+    "hotspot": {
+     "x": 62,
+     "y": 8,
+     "w": 15,
+     "h": 47
+    }
+   }
+  ]
+ },
+ {
+  "id": "botanical",
+  "name": "Botanical room",
+  "background_asset_id": "PM-003",
+  "unlock": {
+   "category": "nature",
+   "count": 3
+  },
+  "cabinets": [
+   {
+    "id": "bot-tall",
+    "name": "Specimen cabinet",
+    "kind": "tall",
+    "slots": 3,
+    "hotspot": {
+     "x": 30,
+     "y": 13,
+     "w": 20,
+     "h": 52
+    }
+   },
+   {
+    "id": "bot-table",
+    "name": "Worktable case",
+    "kind": "tabletop",
+    "slots": 2,
+    "hotspot": {
+     "x": 3,
+     "y": 53,
+     "w": 33,
+     "h": 22
+    }
+   }
+  ]
+ },
+ {
+  "id": "geology",
+  "name": "Earth and stone room",
+  "background_asset_id": "PM-004",
+  "unlock": {
+   "category": "geology",
+   "count": 3
+  },
+  "cabinets": [
+   {
+    "id": "geo-tall",
+    "name": "Mineral cabinet",
+    "kind": "tall",
+    "slots": 3,
+    "hotspot": {
+     "x": 73,
+     "y": 10,
+     "w": 15.5,
+     "h": 52
+    }
+   },
+   {
+    "id": "geo-shelf",
+    "name": "Fossil shelf",
+    "kind": "shelf",
+    "slots": 3,
+    "hotspot": {
+     "x": 32,
+     "y": 9,
+     "w": 28,
+     "h": 43
+    }
+   },
+   {
+    "id": "geo-table",
+    "name": "Specimen case",
+    "kind": "tabletop",
+    "slots": 2,
+    "hotspot": {
+     "x": 7,
+     "y": 54,
+     "w": 22,
+     "h": 17
+    }
+   }
+  ]
+ },
+ {
+  "id": "history",
+  "name": "Little histories room",
+  "background_asset_id": "PM-005",
+  "unlock": {
+   "category": "history",
+   "count": 3
+  },
+  "cabinets": [
+   {
+    "id": "his-tall",
+    "name": "Archive cabinet",
+    "kind": "tall",
+    "slots": 3,
+    "hotspot": {
+     "x": 83,
+     "y": 16,
+     "w": 17,
+     "h": 50
+    }
+   },
+   {
+    "id": "his-table",
+    "name": "Curiosity case",
+    "kind": "tabletop",
+    "slots": 2,
+    "hotspot": {
+     "x": 39,
+     "y": 50,
+     "w": 32,
+     "h": 20
+    }
+   },
+   {
+    "id": "his-globe",
+    "name": "Globe cabinet",
+    "kind": "tall",
+    "slots": 3,
+    "hotspot": {
+     "x": 0,
+     "y": 12,
+     "w": 21,
+     "h": 58
+    }
+   }
+  ]
+ }
 ]

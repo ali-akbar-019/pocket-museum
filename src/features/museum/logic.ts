@@ -1,6 +1,6 @@
 import type { MuseumSave, RoomState } from '../../lib/storage'
 import type { MuseumObject } from '../objects/logic'
-export interface Cabinet { id: string; name: string; kind: string; slots: number }
+export interface Cabinet { id: string; name: string; kind: string; slots: number; hotspot: { x: number; y: number; w: number; h: number } }
 export interface Room { id: string; name: string; background_asset_id: string; unlock: { category: string; count: number } | null; cabinets: Cabinet[] }
 export type CabinetState = 'empty' | 'partially_filled' | 'complete'
 export function unlockProgress(room: Room, all: MuseumObject[], s: MuseumSave) {

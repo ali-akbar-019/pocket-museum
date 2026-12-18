@@ -23,3 +23,8 @@ describe('museum floor', () => {
     expect(cabinetState([null, null])).toBe('empty'); expect(cabinetState(['a', null])).toBe('partially_filled'); expect(cabinetState(['a', 'b'])).toBe('complete')
   })
 })
+describe('hotspots', () => {
+  it('keeps every cabinet hotspot inside the picture', () => {
+    for (const r of R) for (const c of r.cabinets) { const h = c.hotspot; expect(h.x).toBeGreaterThanOrEqual(0); expect(h.y).toBeGreaterThanOrEqual(0); expect(h.x + h.w).toBeLessThanOrEqual(100); expect(h.y + h.h).toBeLessThanOrEqual(100) }
+  })
+})

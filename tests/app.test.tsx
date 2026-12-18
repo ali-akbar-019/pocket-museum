@@ -43,3 +43,15 @@ describe('app flows', () => {
     expect(JSON.parse(localStorage.getItem('pocket-museum:save')!).discovered_object_ids).toEqual(['acorn'])
   })
 })
+describe('museum floor hotspots', () => {
+  it('opens a cabinet from the picture and lets you put an object in it', async () => {
+    localStorage.setItem('pocket-museum:save', JSON.stringify({ schema_version: 1, discovered_object_ids: ['acorn'], collections: [], exhibitions: [], rooms: [], decorations: [], curator_notes: {}, settings: { reducedMotion: false, textScale: 1 } }))
+    open('#/museum')
+    await userEvent.click(screen.getByRole('button', { name: /tall glass cabinet, 0 of 3 slots filled/i }))
+    await new Promise(r => setTimeout(r, 10))
+    const slot = document.getElementById('slot-main-tall-0') as HTMLSelectElement
+    expect(document.activeElement).toBe(slot)
+    await userEvent.selectOptions(slot, 'acorn')
+    expect(screen.getByRole('button', { name: /tall glass cabinet, 1 of 3 slots filled/i })).toBeTruthy()
+  })
+})
